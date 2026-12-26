@@ -24,4 +24,4 @@ Each pick's word and colors are chosen from its title. To choose them yourself, 
 - `design/brookline-boundary.json`: the boundary, from the US Census Bureau (public domain). Letters are Archivo Black and Anton (SIL Open Font License).
 
 ## Going back
-The illustrated design that came before this one is commit `697de15`. To restore it: `git restore --source=697de15 . && git commit -m "Restore illustrated design" && git push`, then put the current `events.json` back.
+The illustrated design that came before this one is commit `697de15`. To restore it: `git restore --source=697de15 . && git add -A && git commit -m "Restore illustrated design" && git push`, then put the current `events.json` back.
