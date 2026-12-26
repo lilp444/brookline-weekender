@@ -1,0 +1,518 @@
+{
+ "updated": "2026-12-23",
+ "events": [
+  {
+   "d": "2026-12-24",
+   "t": "10:30 am, 1 pm",
+   "title": "The Holiday Sing-Along!",
+   "venue": "Puppet Showplace Theater",
+   "addr": "32 Station St",
+   "hood": "Brookline Village",
+   "cat": "Kids",
+   "cost": "$18.50 + $3 fee ($14.50 members)",
+   "desc": "Christmas Eve morning puppet sing-along with Sarah Nolen and Phil Berman. Ages 2 to 9 especially.",
+   "url": "https://www.puppetshowplace.org/calendar/2026/12/24/the-holiday-sing-along-by-sarah-nolen-and-phil-berman",
+   "src": "Puppet Showplace",
+   "dates": [
+    "2026-12-24"
+   ],
+   "ages": "2-9",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "score": 8
+  },
+  {
+   "d": "2026-12-26",
+   "t": "10:30 am",
+   "title": "Home Alone (Kids' Show)",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "cat": "Kids",
+   "cost": "$9.50 kids, $11.50 adults",
+   "ages": "10+",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "desc": "The holiday classic on the big screen at a Saturday and Sunday morning Kids' Show. The Coolidge recommends it for ages 10 and up. 1 hr 43 min.",
+   "url": "https://coolidge.org/films/home-alone",
+   "src": "Coolidge Corner Theatre",
+   "score": 9
+  },
+  {
+   "d": "2026-12-26",
+   "t": "11:30 am",
+   "title": "Family JAM Storytime",
+   "venue": "Brookline Village Library, Children's Program Room",
+   "addr": "361 Washington St",
+   "hood": "Brookline Village",
+   "src": "Public Library of Brookline (via Patch)",
+   "url": "https://brooklinelibrary.libcal.com/calendar",
+   "inout": "Indoor",
+   "cat": "Kids",
+   "cost": "Free",
+   "ages": "0-5",
+   "entry": "Drop-in, check ticket rule at the Children's Desk",
+   "desc": "Songs, stories and movement for families, on the day after Christmas when Brookline Village is the only library branch open.",
+   "score": 8
+  },
+  {
+   "d": "2026-12-27",
+   "t": "Sun 10:30 am, 1, 3 pm; Mon to Wed 10:30 am, 1 pm",
+   "title": "Hansel and Gretel",
+   "venue": "Puppet Showplace Theater",
+   "addr": "32 Station St",
+   "hood": "Brookline Village",
+   "cat": "Kids",
+   "cost": "$18.50 + $3 fee ($14.50 members)",
+   "desc": "Tanglewood Marionettes' hand-carved puppets tell the fairy tale in 45 minutes. Recommended for ages 4 to 9. Weekend mornings sell out first, so book ahead.",
+   "url": "https://www.puppetshowplace.org/calendar/2026/12/27/hansel-and-gretel-by-tanglewood-marionettes",
+   "src": "Puppet Showplace",
+   "dates": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "ages": "4-9",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "pick": true,
+   "score": 11
+  },
+  {
+   "d": "2026-12-27",
+   "t": "3 pm",
+   "title": "Family Crafternoon: Snowpeople!",
+   "venue": "Brookline Village Library, Children's Program Room",
+   "addr": "361 Washington St",
+   "hood": "Brookline Village",
+   "src": "Public Library of Brookline (via Patch)",
+   "url": "https://brooklinelibrary.libcal.com/calendar",
+   "inout": "Indoor",
+   "cat": "Kids",
+   "cost": "Free",
+   "ages": "Families",
+   "entry": "Drop-in",
+   "desc": "Make snowpeople together, snow or no snow. Pairs well with the 1 pm Hansel and Gretel next door at Puppet Showplace.",
+   "score": 8
+  },
+  {
+   "d": "2026-12-28",
+   "t": "10:30 am",
+   "title": "Sensory Playdate",
+   "venue": "Brookline Village Library, Children's Program Room",
+   "addr": "361 Washington St",
+   "hood": "Brookline Village",
+   "src": "Public Library of Brookline (via Patch)",
+   "url": "https://brooklinelibrary.libcal.com/calendar",
+   "inout": "Indoor",
+   "cat": "Kids",
+   "cost": "Free",
+   "ages": "3-5",
+   "entry": "Check ticket rule at the Children's Desk",
+   "desc": "Hands-on sensory play stations for preschoolers. Ages 3 to 5.",
+   "score": 8
+  },
+  {
+   "d": "2026-12-28",
+   "t": "2 pm",
+   "title": "Super Smash Bros Tournament",
+   "venue": "Brookline Village Library, Druker Auditorium",
+   "addr": "361 Washington St",
+   "hood": "Brookline Village",
+   "src": "Public Library of Brookline (via Patch)",
+   "url": "https://brooklinelibrary.libcal.com/calendar",
+   "inout": "Indoor",
+   "cat": "Teens",
+   "cost": "Free",
+   "ages": "Kids and teens, ages not listed",
+   "entry": "Check the library calendar",
+   "desc": "A vacation-week Smash Bros tournament on the big screen in Druker Auditorium.",
+   "score": 7
+  },
+  {
+   "d": "2026-12-28",
+   "t": "4 pm",
+   "title": "Kids' Drop-in Crafts",
+   "venue": "Brookline Village Library, Children's Program Room",
+   "addr": "361 Washington St",
+   "hood": "Brookline Village",
+   "src": "Public Library of Brookline (via Patch)",
+   "url": "https://brooklinelibrary.libcal.com/calendar",
+   "inout": "Indoor",
+   "cat": "Kids",
+   "cost": "Free",
+   "ages": "Kids, ages not listed",
+   "entry": "Drop-in",
+   "desc": "Open craft table for kids during vacation week. Materials provided.",
+   "score": 7
+  },
+  {
+   "d": "2026-12-31",
+   "t": "2 to 4 pm",
+   "title": "Party Animals puppet show at First Night Boston",
+   "venue": "Boston Public Library, Central Library (Guastavino Room)",
+   "addr": "700 Boylston St, Boston",
+   "hood": "Just over the line: Copley (Green Line)",
+   "cat": "Kids",
+   "cost": "See First Night Boston site",
+   "ages": "Families",
+   "entry": "See First Night Boston site",
+   "inout": "Indoor",
+   "desc": "Just over the line: Puppet Showplace brings Sarah Nolen's rock-and-roll animal party to First Night, with a make-your-own-puppet table after. One Green Line ride from Brookline.",
+   "url": "https://www.puppetshowplace.org/calendar/2026/12/31/puppet-showplace-at-first-night-boston-on-new-years-eve",
+   "src": "Puppet Showplace Theater",
+   "score": 8
+  },
+  {
+   "d": "2027-01-01",
+   "t": "10:30 am, 1, 3 pm",
+   "title": "Rapunzel",
+   "venue": "Puppet Showplace Theater",
+   "addr": "32 Station St",
+   "hood": "Brookline Village",
+   "cat": "Kids",
+   "cost": "$18.50 + $3 fee ($14.50 members)",
+   "desc": "Vacation Week Palooza: puppets by Elizabeth Dapo. Ages 4 to 8.",
+   "url": "https://www.puppetshowplace.org/calendar/2027/01/01/rapunzel-by-elizabeth-dapo",
+   "src": "Puppet Showplace",
+   "dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
+   "ages": "4-8",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "pick": true,
+   "score": 10
+  },
+  {
+   "d": "2027-01-03",
+   "t": "10:30 am",
+   "title": "Magic & Beyond with David Garrity",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "cat": "Kids",
+   "cost": "$12.50 kids, $15.50 adults",
+   "ages": "2+",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "desc": "A live one-hour illusion show with comedy and audience participation, to close out winter break. Ages 2 and up.",
+   "url": "https://coolidge.org/events/magic-beyond-featuring-illusionist-david-garrity",
+   "src": "Coolidge Corner Theatre",
+   "pick": true,
+   "score": 10
+  },
+  {
+   "d": "2027-01-07",
+   "t": "7 pm",
+   "title": "Wednesday Is Prince Spaghetti Day",
+   "venue": "Larz Anderson Auto Museum",
+   "addr": "15 Newton St",
+   "hood": "South Brookline",
+   "cat": "Books & talks",
+   "cost": "See site",
+   "desc": "Historian Anthony Sammarco on the North End pasta maker and its famous ad campaign.",
+   "url": "https://www.larzanderson.org/event-details/wednesday-is-prince-spaghetti-day",
+   "src": "Larz Anderson Auto Museum",
+   "ages": "Adults",
+   "entry": "See site",
+   "inout": "Indoor",
+   "pick": true,
+   "score": 8
+  },
+  {
+   "d": "2027-01-09",
+   "t": "10:30 am",
+   "title": "Frozen (Kids' Show)",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "cat": "Kids",
+   "cost": "$9.50 kids, $11.50 adults",
+   "ages": "3-10",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "desc": "Saturday-morning Kids' Show. The Coolidge recommends its Kids' Shows for ages 3 to 10.",
+   "url": "https://coolidge.org/films/frozen",
+   "src": "Coolidge Corner Theatre",
+   "score": 8
+  },
+  {
+   "d": "2027-01-17",
+   "t": "10:30 am",
+   "title": "Cool Runnings (Kids' Show)",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "src": "Coolidge Corner Theatre",
+   "inout": "Indoor",
+   "entry": "Buy tickets",
+   "cat": "Kids",
+   "cost": "$9.50 kids, $11.50 adults",
+   "ages": "8+",
+   "desc": "The Jamaican bobsled team comedy at the Sunday-morning Kids' Show. The Coolidge recommends it for ages 8 and up.",
+   "url": "https://coolidge.org/films/cool-runnings",
+   "score": 7
+  },
+  {
+   "d": "2027-01-23",
+   "t": "10:30 am",
+   "title": "Josh and the Jamtones (live)",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "cat": "Kids",
+   "cost": "$12.50 kids, $15.50 adults",
+   "ages": "2+",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "desc": "Boston's family rock band plays a one-hour live set that parents enjoy too. Ages 2 and up.",
+   "url": "https://coolidge.org/events/josh-and-jamtones",
+   "src": "Coolidge Corner Theatre",
+   "pick": true,
+   "score": 10
+  },
+  {
+   "d": "2027-01-23",
+   "t": "10:30 am, 1 pm",
+   "title": "The Good News Gus Show",
+   "venue": "Puppet Showplace Theater",
+   "addr": "32 Station St",
+   "hood": "Brookline Village",
+   "cat": "Kids",
+   "cost": "$18.50 + $3 fee ($14.50 members)",
+   "desc": "Puppetry by Harry LaCoste. Ages 2 to 7.",
+   "url": "https://www.puppetshowplace.org/calendar/2027/01/23/the-good-news-gus-show-by-harry-lacoste",
+   "src": "Puppet Showplace",
+   "dates": [
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "score": 7,
+   "ages": "2-7"
+  },
+  {
+   "d": "2027-01-28",
+   "t": "7 pm",
+   "title": "The Science and Art of Motorcycling",
+   "venue": "Larz Anderson Auto Museum",
+   "addr": "15 Newton St",
+   "hood": "South Brookline",
+   "cat": "Books & talks",
+   "cost": "See site",
+   "desc": "Journalist Kevin Cameron and photographer John Owens on the machines that shaped motorcycle history.",
+   "url": "https://www.larzanderson.org/event-details/the-science-and-art-of-motorcycling",
+   "src": "Larz Anderson Auto Museum",
+   "ages": "Adults",
+   "entry": "See site",
+   "inout": "Indoor",
+   "score": 7
+  },
+  {
+   "d": "2027-01-30",
+   "t": "10:30 am, 1 pm",
+   "title": "Grand Reopening Variety Show!",
+   "venue": "Puppet Showplace Theater",
+   "addr": "32 Station St",
+   "hood": "Brookline Village",
+   "cat": "Kids",
+   "cost": "10:30 show is pay what you can; 1 pm tickets, see site",
+   "desc": "The theater celebrates its reopening with a puppet variety show. All ages.",
+   "url": "https://www.puppetshowplace.org/calendar/2027/01/30/grand-reopening-variety-show",
+   "src": "Puppet Showplace",
+   "dates": [
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "pick": true,
+   "score": 10,
+   "ages": "All ages"
+  },
+  {
+   "d": "2027-01-30",
+   "t": "10:30 am",
+   "title": "WALL-E (Kids' Show)",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "cat": "Kids",
+   "cost": "$9.50 kids, $11.50 adults",
+   "ages": "5+",
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "dates": [
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "desc": "Pixar's robot love story at the weekend Kids' Show. Recommended for ages 5 and up.",
+   "url": "https://coolidge.org/films/wall-e",
+   "src": "Coolidge Corner Theatre",
+   "score": 8
+  },
+  {
+   "d": "2027-02-06",
+   "t": "10:30 am, 1, 3 pm",
+   "title": "The Ice River: A Monkey King Tale",
+   "venue": "Puppet Showplace Theater",
+   "addr": "32 Station St",
+   "hood": "Brookline Village",
+   "cat": "Kids",
+   "cost": "Tickets, see site",
+   "desc": "Galapagos Puppets with the Jimmy Zhao Chinese Music Ensemble, for Lunar New Year season. Ages 5 to 10.",
+   "url": "https://www.puppetshowplace.org/calendar/2027/02/06/the-ice-river-a-monkey-king-tale-by-galapagos-puppets-jimmy-zhao-chinese-music-ensemble",
+   "src": "Puppet Showplace",
+   "dates": [
+    "2027-02-06",
+    "2027-02-07"
+   ],
+   "entry": "Buy tickets",
+   "inout": "Indoor",
+   "score": 9,
+   "ages": "5-10"
+  },
+  {
+   "d": "2027-02-07",
+   "t": "10:30 am",
+   "title": "Davey the Clown (live)",
+   "venue": "Coolidge Corner Theatre",
+   "addr": "290 Harvard St",
+   "hood": "Coolidge Corner",
+   "src": "Coolidge Corner Theatre",
+   "inout": "Indoor",
+   "entry": "Buy tickets",
+   "cat": "Kids",
+   "cost": "$12.50 kids, $15.50 adults",
+   "ages": "2+",
+   "desc": "Juggling, unicycling, accordion, magic and balloon animals in a one-hour live show with plenty of audience participation. Ages 2 and up.",
+   "url": "https://coolidge.org/events/davey-clown",
+   "score": 9
+  }
+ ],
+ "town": [
+  {
+   "due": "",
+   "title": "Holiday trash and Town Hall hours",
+   "desc": "Town offices close at 12:30 pm Dec 24 and Dec 31 and all day Dec 25 and Jan 1. Friday trash and recycling moves to Saturday both weeks.",
+   "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2656"
+  },
+  {
+   "due": "2027-01-08",
+   "title": "Comments due on 1280 Boylston St state environmental review",
+   "desc": "Public comments on the state review of the 1280 Boylston St project close January 8.",
+   "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2643"
+  },
+  {
+   "due": "2027-01-13",
+   "title": "Six affordable condos at 45 Bartlett Crescent",
+   "desc": "Applications due January 13. Lottery on Zoom January 20 at 6 pm.",
+   "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2642"
+  },
+  {
+   "due": "2027-01-15",
+   "title": "Affordable 2-bedroom at 19 Englewood Ave #1, $346,888",
+   "desc": "Applications due January 15. Lottery on Zoom January 25.",
+   "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2654"
+  },
+  {
+   "due": "",
+   "title": "Clear leaves from your storm drain",
+   "desc": "The Town asks residents to keep the drain by their home clear to prevent street flooding this winter.",
+   "url": "https://www.brooklinema.gov/3725/Leaves-Flood-Prevention"
+  },
+  {
+   "due": "",
+   "title": "Sign up for AlertBrookline",
+   "desc": "Emergency, snow and safety alerts from the Town by text, call or email.",
+   "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2651"
+  }
+ ],
+ "screen": [
+  {
+   "title": "Dune: Part Three in 70mm",
+   "note": "Cinema in 70mm, Moviehouse 1",
+   "url": "https://coolidge.org/films/dune-part-three-70mm"
+  },
+  {
+   "title": "Behemoth!, Elsinore, Paper Tiger, Minotaur, Wild Horse Nine, Club Kid",
+   "note": "Now playing",
+   "url": "https://coolidge.org/showtimes"
+  },
+  {
+   "title": "Kids' Shows: Home Alone, Magic & Beyond, Frozen",
+   "note": "Weekend mornings, 10:30 am",
+   "url": "https://coolidge.org/programs/kids-shows"
+  }
+ ],
+ "theme": {
+  "from": "2026-12-24",
+  "to": "2027-01-03",
+  "label": "Winter break, Dec 24 to Jan 1",
+  "note": "Brookline schools are out Dec 24 to Jan 1. Here’s what’s worth doing with kids all week, indoors."
+ },
+ "every": [
+  {
+   "title": "Family Storytime, Coolidge Corner Library",
+   "when": "Tuesdays 10:30 am",
+   "ages": "0-5",
+   "entry": "No ticket",
+   "url": "https://www.brooklinelibrary.org/kids/ongoing-programs/"
+  },
+  {
+   "title": "Singalong, Coolidge Corner Library",
+   "when": "Wednesdays 10:30 am",
+   "ages": "0-5",
+   "entry": "No ticket",
+   "url": "https://www.brooklinelibrary.org/kids/ongoing-programs/"
+  },
+  {
+   "title": "Family Storytime, Brookline Village Library",
+   "when": "Wednesdays 10:30 am",
+   "ages": "0-5",
+   "entry": "Free ticket at the Children’s Desk from 10 am",
+   "url": "https://www.brooklinelibrary.org/kids/ongoing-programs/"
+  },
+  {
+   "title": "Kids Crafternoon, Coolidge Corner Library",
+   "when": "Thursdays 3:30 to 4:30 pm",
+   "ages": "5-9",
+   "entry": "Drop-in",
+   "url": "https://www.brooklinelibrary.org/kids/ongoing-programs/"
+  },
+  {
+   "title": "Public skate, Kirrane Rink (Larz Anderson Park)",
+   "when": "Thu 9 am to noon; Fri noon to 3, 7 to 10 pm; Sat & Sun from noon",
+   "ages": "All ages",
+   "entry": "$6 kids, $8 adults (residents); rentals $8",
+   "url": "https://www.brooklinerec.com/152/Kirrane-Ice-Skating-Rink"
+  }
+ ],
+ "everyNote": "Library programs follow the school year and may pause over the break; libraries close at 2 pm Dec 24 and all day Dec 25. Rink hours change on holidays, so check before you go.",
+ "ahead": [
+  {
+   "title": "February vacation (Feb 15 to 19): book now",
+   "desc": "Puppet Showplace's February Palooza (Three Billy Goats Gruff, The Fairy Circus, a bilingual Goldilocks for ages 0 to 6) and the Coolidge's daily sing-alongs (Little Mermaid, Moana, KPop Demon Hunters) are on sale. Puppet Showplace's week-long puppet camp for grades 2 to 6 runs the same week.",
+   "url": "https://www.puppetshowplace.org"
+  },
+  {
+   "title": "Free and half-price museum passes from the library",
+   "desc": "Brookline residents can book discounted passes to the Children’s Museum, Museum of Science, Aquarium and more, up to 8 weeks ahead. Vacation-week slots go first.",
+   "url": "https://brooklinelibrary.org/what-we-have/passes"
+  },
+  {
+   "title": "Rapunzel at Puppet Showplace, Jan 1 to 3",
+   "desc": "The last vacation-week show before the theater closes for renovations until Jan 30. Weekend mornings fill first.",
+   "url": "https://www.puppetshowplace.org/calendar/2027/01/01/rapunzel-by-elizabeth-dapo"
+  }
+ ]
+}
