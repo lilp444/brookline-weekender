@@ -61,12 +61,11 @@ function filtered(){
     if(q&&!(e.title+' '+e.venue+' '+e.addr+' '+e.desc+' '+e.hood+' '+e.cat).toLowerCase().includes(q))return false;
     return true});
 }
-/* Each listing gets a picture from art/. An "art" field in events.json (e.g. "art":"skate") overrides the guess. */
-const ART=[[/hansel/i,'gingerbread'],[/rapunzel/i,'tower'],[/skat|rink|\bice show/i,'skate'],[/snow ?(people|m[ae]n)/i,'snow'],[/craft|paint|collage/i,'craft'],[/smash|game|gaming|chess|lego|pok[eé]mon/i,'game'],[/magic|illusion|clown|circus/i,'magic'],
-  [/puppet|marionette/i,'puppet'],[/jamtones|concert|singalong|sing-along|\bjam\b|band|orchestra|choir|recital|jazz/i,'music'],[/storytime|author|reading|library/i,'book'],[/motor|\bauto\b|\bcar\b/i,'car'],[/film|movie|kids. show|cinema|theatre/i,'movie']];
-const art=e=>{if(/^[a-z]+$/.test(e.art||''))return e.art;for(const t of [e.title,e.venue+' '+e.cat+' '+e.desc])for(const [r,a] of ART)if(r.test(t))return a;return 'ticket'};
-const pic=e=>`<img src="art/${art(e)}.svg" width="480" height="360" alt="" loading="lazy">`;
-const row=e=>`<article class="ev"><a class="im" href="${esc(e.url)}" tabindex="-1" aria-hidden="true">${pic(e)}</a><div><div class="tm">${esc(e.t)}${e.pick?' · Our pick':''}</div><h4><a href="${esc(e.url)}">${esc(e.title)}</a></h4><div class="vn">${esc(e.venue)}${e.addr?', '+esc(e.addr):''}</div><p>${esc(e.desc)}</p>${e.also.length?`<div class="also">Also ${e.also.map(fmtMD).join(', ')}</div>`:''}</div><div class="side"><b>${esc(ages(e)||e.cat)}</b>${[...new Set([e.cost,e.entry,STOP[e.hood]||e.hood])].filter(Boolean).map(x=>'<span>'+esc(x)+'</span>').join('')}<button class="lk ics" type="button" data-ics="${esc(e.d+'|'+e.title+'|'+e.venue)}">Add to my calendar</button></div></article>`;
+const PARK={'Coolidge Corner':'Parking: Centre St meters, free Sundays and after 8 pm','Brookline Village':'Parking: Station St meters or One Brookline Place garage','South Brookline':'Parking: on site, limited'};
+const stop=e=>STOP[e.hood]||e.hood;
+const price=e=>/^see (web)?site$/i.test(e.cost||'')?'Price on their site':e.cost;
+const entry=e=>/^see site$/i.test(e.entry||'')?'':e.entry;
+const row=e=>`<article class="ev"><div class="tm">${esc(e.t)}${e.pick?'<i>Our pick</i>':''}</div><div class="wt"><h4><a href="${esc(e.url)}">${esc(e.title)}</a></h4><p>${esc(e.desc)}</p>${e.also.length?`<p class="also">Also ${e.also.map(fmtMD).join(', ')}</p>`:''}</div><div class="side"><b>${esc(e.venue)}</b>${[...new Set([e.addr,ages(e)||e.cat,price(e),entry(e),stop(e),PARK[e.hood]])].filter(Boolean).map(x=>'<span>'+esc(x)+'</span>').join('')}<button class="lk ics" type="button" data-ics="${esc(e.d+'|'+e.title+'|'+e.venue)}">Add to my calendar</button></div></article>`;
 function render(){
   const all=fold(filtered());const lim=!showAll&&!day&&mode==='all'&&!$('q').value.trim()&&!$('cat').value&&!$('hood').value;
   const ev=lim?all.filter(e=>e.d<=cut):all;const later=all.length-ev.length;
@@ -75,43 +74,35 @@ function render(){
   $('count').textContent=all.length?all.length+(ev.length===1?' listing':' listings')+(day?' on '+fmtDay(day)+', '+fmtMD(day):''):'';
   $('list').innerHTML=days.length?days.map(d=>`<div class="day${d===today?' today':''}"><div class="dayh"><h3>${d===today?'Today':esc(fmtDay(d))}</h3><span>${esc(pd(d).toLocaleDateString('en-US',{month:'long',day:'numeric'}))}</span></div>${ev.filter(e=>e.d===d).map(row).join('')}</div>`).join(''):'<p class="empty">Nothing matches. Try another day or filter.</p>';
   document.querySelectorAll('#strip button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===day));
-  const on=$('strip').querySelector('[aria-pressed=true]')||$('strip').querySelector('button'),car=$('car');
-  if(on&&car)car.style.transform=`translateX(${Math.max(0,on.offsetLeft+on.offsetWidth/2-24)}px)`;
   try{localStorage.setItem('btw',JSON.stringify({mode,cat:$('cat').value,hood:$('hood').value}))}catch(e){}
 }
 function setMode(m,quiet){mode=m;day='';document.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===m));if(!quiet)render()}
 
-/* The marquee in the street scene shows the next thing on at the real Coolidge. */
-function marquee(up){
-  const e=up.find(x=>/coolidge corner theatre/i.test(x.venue)),a=$('mq1'),b=$('mq2');if(!e||!a)return;
-  a.textContent=e.title.replace(/\s*\(.*?\)|\s+(with|featuring)\s.*/gi,'').toUpperCase();
-  b.textContent=(e.d===today?'TODAY':fmtDay(e.d).toUpperCase()+(e.d>wk?' '+fmtMD(e.d).toUpperCase():''))+' '+e.t.split(',')[0].toUpperCase();
-  try{const n=a.getComputedTextLength();if(n>290)a.setAttribute('font-size',Math.floor(33*290/n))}catch(_){}
-}
 const picks=up=>{const f=fold(up);return [...f.filter(e=>e.pick),...f.filter(e=>!e.pick).sort((a,b)=>(b.score||0)-(a.score||0))].slice(0,5).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0)};
 const whenS=e=>(e.d===today?'Today':fmtDy(e.d)+', '+fmtMD(e.d));
+const first=t=>t.split(/[,;]/)[0].replace(/^\w{3} (?=\d)/,'');
 function five(up){
   const p=picks(up);if(!p.length){$('fv').innerHTML='<p class="empty">New picks land Thursday.</p>';return}
   $('fiveNote').textContent='Chosen from '+fold(up).length+' upcoming listings. Nobody can pay to be here.';
-  const facts=e=>esc([ages(e),e.cost,(STOP[e.hood]||e.hood)].filter(Boolean).join(' · '));
-  const [l,...r]=p;
-  $('fv').innerHTML=`<a class="lead" href="${esc(l.url)}"><img src="art/${art(l)}.svg" width="960" height="720" alt=""><div><div class="when">${esc(whenS(l))} · ${esc(l.t.split(/[,;]/)[0].replace(/^\w{3} (?=\d)/,''))}</div><h3>${esc(l.title)}</h3><p>${esc(l.desc)}</p><p class="facts">${esc(l.venue)} · ${facts(l)}${l.also.length?' · Also '+esc(l.also.map(fmtMD).join(', ')):''}</p><span class="btn y">Times and tickets</span></div></a>
-  <div class="four">${r.map(e=>`<a class="pick" href="${esc(e.url)}"><div class="im">${pic(e)}</div><div class="when">${esc(whenS(e))} · ${esc(e.t.split(/[,;]/)[0])}</div><h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p><p class="facts">${facts(e)}</p></a>`).join('')}</div>`;
+  const one=(e,i)=>{const c=TOWN.pick(e);return `<a class="pick p${i}" href="${esc(e.url)}" style="--g:${c.ground};--x:${c.text}"><div class="im">${TOWN.draw(c.word,c)}</div><div class="tx"><p class="when">${esc(whenS(e))}, ${esc(first(e.t))}</p><h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p><p class="facts">${esc([e.venue,ages(e),price(e),stop(e)].filter(Boolean).join(' · '))}${e.also.length?' · Also '+esc(e.also.map(fmtMD).join(', ')):''}</p><span class="go">${/ticket/i.test(e.entry||'')?'Get tickets':'Details'}</span></div></a>`};
+  $('fv').innerHTML=p.map(one).join('');
 }
 function mail(up){
+  const p=picks(up).slice(0,3);if(!p.length)return;const c=TOWN.pick(p[0]);
   $('envDate').textContent=fmtMD(today)+' to '+fmtMD(wk);
-  $('envBody').innerHTML='<h3>Good morning, Brookline.</h3>'+picks(up).slice(0,3).map(e=>`<a class="li" href="${esc(e.url)}">${pic(e)}<div><b>${esc(e.title)}</b><span>${esc(whenS(e))} · ${esc(e.venue)}</span></div></a>`).join('');
+  $('envCover').style.background=c.ground;$('envCover').innerHTML=TOWN.draw(c.word,c);
+  $('envBody').innerHTML=p.map((e,i)=>`<a class="li" href="${esc(e.url)}"><b>${esc(e.title)}</b><span>${esc(whenS(e))}, ${esc(first(e.t))}. ${esc(e.venue)}.</span></a>`).join('');
 }
 function strip(up){
   const ds=[];for(let i=0;i<14;i++)ds.push(key(addDays(now,i)));
-  $('strip').innerHTML='<img class="car" id="car" src="art/tram.svg" alt="">'+ds.map(d=>{const n=fold(up.filter(e=>e.d===d)).length;return `<button data-d="${d}" class="${n?'':'none'}" aria-pressed="false"><small>${d===today?'Today':esc(fmtDy(d))}</small><b>${pd(d).getDate()}</b><span>${n?n+(n===1?' event':' events'):'Quiet'}</span></button>`}).join('');
+  $('strip').innerHTML=ds.map(d=>{const n=fold(up.filter(e=>e.d===d)).length;return `<button data-d="${d}" class="${n?'':'none'}" aria-pressed="false"><small>${d===today?'Today':esc(fmtDy(d))}</small><b>${pd(d).getDate()}</b><span>${n?n+(n===1?' thing':' things'):'Quiet'}</span></button>`}).join('');
   $('strip').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{day=day===b.dataset.d?'':b.dataset.d;mode='all';document.querySelectorAll('[data-w]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.w==='all'));render()}));
 }
 function boot(j){
   j.events=j.events.flatMap(e=>e.dates&&e.dates.length?e.dates.map(d=>({...e,d})):[e]).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
   data=j;const up=upcoming();
   $('fDate').textContent=pd(j.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
-  marquee(up);five(up);mail(up);strip(up);if(document.fonts)document.fonts.ready.then(()=>marquee(up));
+  five(up);mail(up);strip(up);
   try{const ld={'@context':'https://schema.org','@graph':fold(up).slice(0,40).map(e=>{const m=/(\d{1,2})(?::(\d\d))?\s*(am|pm)/i.exec(e.t||'');let st=e.d;if(m){let h=+m[1]%12;if(/pm/i.test(m[3]))h+=12;st+='T'+String(h).padStart(2,'0')+':'+(m[2]||'00')}
     return {'@type':'Event',name:e.title,startDate:st,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:e.hood==='Online'?'https://schema.org/OnlineEventAttendanceMode':'https://schema.org/OfflineEventAttendanceMode',
       location:e.hood==='Online'?{'@type':'VirtualLocation',url:e.url}:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.addr||'',addressLocality:'Brookline',addressRegion:'MA',addressCountry:'US'}},
@@ -136,7 +127,7 @@ $('list').addEventListener('click',ev=>{const b=ev.target.closest('[data-ics]');
   let when;if(m){let h=+m[1]%12;if(/pm/i.test(m[3]))h+=12;const mi=+(m[2]||0);when='DTSTART;TZID=America/New_York:'+ymd+'T'+p2(h)+p2(mi)+'00\r\nDTEND;TZID=America/New_York:'+ymd+'T'+p2(Math.min(h+1,23))+p2(mi)+'00'}
   else{const n=key(addDays(pd(d),1)).replace(/-/g,'');when='DTSTART;VALUE=DATE:'+ymd+'\r\nDTEND;VALUE=DATE:'+n}
   const x=t=>String(t||'').replace(/[\\;,]/g,c=>'\\'+c).replace(/\n/g,' ');
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Brookline Weekender//EN','BEGIN:VEVENT','UID:'+ymd+'-'+Math.random().toString(36).slice(2)+'@brookline-this-week',
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Brookline Weekender//EN','BEGIN:VEVENT','UID:'+ymd+'-'+Math.random().toString(36).slice(2)+'@brookline-weekender',
     'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z',when,'SUMMARY:'+x(e.title),'LOCATION:'+x(e.venue+(e.addr?', '+e.addr:'')),
     'DESCRIPTION:'+x(e.t+'. '+(e.cost||'')+' '+e.url),'URL:'+e.url,'END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);a.download=ti.replace(/[^\w]+/g,'-').slice(0,40)+'.ics';document.body.appendChild(a);a.click();a.remove()});
@@ -149,6 +140,16 @@ async function share(btn){
   catch(e){if(e&&e.name==='AbortError')return;btn.textContent=url}
   setTimeout(()=>btn.textContent=old,2500);
 }
+/* Fill the town yourself: nothing typed here leaves the page. */
+const own=['stage','ice','sauce','baize','loud','gold','paper','curtain'];let ownN=0;
+const ownDraw=()=>{const c=TOWN.looks[own[ownN%own.length]],w=TOWN.clean($('ownW').value)||'BAGELS';$('ownPic').style.background=c.ground;$('ownPic').innerHTML=TOWN.draw(w,c,{attr:` role="img" aria-label="${esc(w)}, stretched to fill the shape of Brookline"`});return{w,c}};
+$('ownW').addEventListener('input',ownDraw);$('ownC').addEventListener('click',()=>{ownN++;ownDraw()});
+$('ownS').addEventListener('click',()=>{const {w,c}=ownDraw(),im=new Image();im.onload=()=>{const k=document.createElement('canvas');k.width=1080;k.height=1350;const x=k.getContext('2d');x.fillStyle=c.ground;x.fillRect(0,0,1080,1350);x.drawImage(im,60,70,960,1012);x.fillStyle=c.text;x.font='900 58px Archivo, Arial, sans-serif';x.fillText('Stay in town.',62,1196);x.font='500 32px Archivo, Arial, sans-serif';x.fillText('Five things to do in Brookline, free every Thursday',62,1250);x.fillText(SITE.replace(/^https:\/\/|\/$/g,''),62,1294);
+  k.toBlob(async b=>{const f=new File([b],'brookline-'+w.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.png',{type:'image/png'});
+    try{if(/Mobi|Android|iPhone|iPad/.test(navigator.userAgent)&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});return}}catch(e){if(e&&e.name==='AbortError')return}
+    const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)},'image/png')};
+  im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(TOWN.draw(w,c,{attr:' width="960" height="1012"'}))});
+ownDraw();$('noPic').innerHTML=TOWN.draw('NO',{town:'#ff4f9a',ink:'#33040f'});
 ['shareMid'].forEach(id=>$(id).addEventListener('click',e=>share(e.currentTarget)));
 ['q','cat','hood'].forEach(id=>$(id).addEventListener('input',render));
 addEventListener('claude:export',e=>e.detail.setRows('#list',upcoming().map(x=>({Date:x.d,Time:x.t,Event:x.title,Venue:x.venue+(x.addr?', '+x.addr:''),Neighborhood:x.hood,Category:x.cat,Cost:x.cost,Details:x.desc,Link:x.url}))));

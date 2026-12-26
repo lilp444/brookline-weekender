@@ -2,25 +2,130 @@
  "date": "Thursday, January 7, 2027",
  "subject": "February camps fill this month (and 5 things for this weekend)",
  "preview": "Your Brookline weekend, planned. Plus two February deadlines worth putting in your calendar now.",
- "headline": "Your weekend, sorted.",
- "intro": ["Hi neighbors,", "This is the first Brookline Weekender. Every Thursday you'll get the five best things to do in Brookline that weekend, the deadlines worth knowing, and the free stuff people miss. It's a five-minute read.", "One thing this week can't wait: <b>February vacation camps are filling now</b>, weeks before most of us start thinking about February. More on that below the picks."],
- "picks": [
-  {"art": "movie", "title": "Frozen on the big screen", "when": "Saturday, 10:30 am", "facts": "Ages 3 to 10 · $9.50 kids, $11.50 adults · Coolidge Corner (C)", "text": "The Coolidge Corner Theatre's Kids' Show, 1 hour 42 minutes. The Saturday morning Kids' Shows draw a crowd, so buy ahead.", "url": "https://coolidge.org/films/frozen", "cta": "Get tickets"},
-  {"art": "skate", "title": "Skating at Kirrane", "when": "Sat and Sun, from noon", "facts": "$6 kids, $8 adults (residents), free under 2", "text": "The cheapest good afternoon in town. Skates rent for $8 and helmets for $2. It's in Larz Anderson Park, so plan to drive.", "url": "https://www.brooklinerec.com/152/Kirrane-Ice-Skating-Rink", "cta": "Rink hours"},
-  {"art": "car", "title": "Prince Spaghetti Day", "when": "Tonight, 7 pm", "facts": "Adults · Larz Anderson Auto Museum", "text": "Historian Anthony Sammarco on the Boston ad that people of a certain age can still recite. A good one to bring a parent or grandparent to.", "url": "https://www.larzanderson.org/event-details/wednesday-is-prince-spaghetti-day", "cta": "Details"},
-  {"art": "ticket", "title": "The car museum, free", "when": "Sat and Sun, 10 am to 3 pm", "facts": "Free for up to 4 with a library pass · $15 adults without", "text": "Borrow the Larz Anderson pass from the Brookline Village library with your Brookline card. Kids under 6 are free anyway.", "url": "https://brooklinelibrary.org/what-we-have/passes", "cta": "Reserve the pass", "recheck": "Pass availability and museum hours"},
-  {"art": "tram", "title": "Dune: Part Three in 70mm", "when": "Evenings at the Coolidge", "facts": "Coolidge Corner (C) · 2 hr 20 min", "text": "For after bedtime, if you can land a sitter: the big one, on film, in Moviehouse 1.", "url": "https://coolidge.org/films/dune-part-three-70mm", "cta": "Showtimes", "recheck": "Only listed through Dec 31 so far. Confirm it is still playing Jan 8 to 10, or swap in a Booksmith event."}
+ "headline": "Boston asked.<br>We said no.",
+ "intro": [
+  "Good morning.",
+  "In October 1873 Boston asked Brookline to join it. The town voted 707 to 299 against, and we've been surrounded ever since. This email is for the 707: every Thursday, five good things to do without leaving town, the deadlines worth knowing, and the free things people miss. It takes five minutes.",
+  "One thing can't wait. <b>February vacation camps are filling now</b>, weeks before most of us think about February. That's under the picks."
  ],
- "feature": {"title": "February vacation: book now", "text": "School is closed Monday Feb 15 to Friday Feb 19.", "dates": [
-   ["Jan 18", "<b>Registration closes for Puppet Showplace's Puppet Adventure.</b> Grades 2 to 6. $650 for five days, $520 for four, and siblings get $25 off."],
-   ["Jan 28", "<b>Viking Sports early-bird pricing ends.</b> Ages 5 to 12 at the Brookline High gym: $425 for the week until then, $475 after."],
-   ["Now", "<b>Half-price museum passes.</b> Brookline residents can book the Children's Museum, Museum of Science and Aquarium up to 8 weeks ahead. Vacation week is already open."]],
-   "url": "february.html", "cta": "See everything for February"},
- "free": [["Tue 10:30 am", "<b>Family Storytime</b>, Coolidge Corner Library. Ages 0 to 5, no ticket."], ["Wed 10:30 am", "<b>Singalong</b> at Coolidge Corner, or <b>Storytime</b> at Brookline Village (free ticket from 10 am)."], ["Thu 3:30 pm", "<b>Kids Crafternoon</b>, Coolidge Corner Library. Ages 5 to 9."]],
+ "picks": [
+  {
+   "title": "Frozen on the big screen",
+   "when": "Saturday, 10:30 am",
+   "facts": "Ages 3 to 10 · $9.50 kids, $11.50 adults · Coolidge Corner (C)",
+   "text": "The Coolidge Corner Theatre's Kids' Show, 1 hour 42 minutes. The Saturday morning Kids' Shows draw a crowd, so buy ahead.",
+   "url": "https://coolidge.org/films/frozen",
+   "cta": "Get tickets",
+   "word": "FROZEN",
+   "look": "ice"
+  },
+  {
+   "title": "Skating at Kirrane",
+   "when": "Sat and Sun, from noon",
+   "facts": "$6 kids, $8 adults (residents), free under 2",
+   "text": "The cheapest good afternoon in town. Skates rent for $8 and helmets for $2. It's in Larz Anderson Park, so plan to drive.",
+   "url": "https://www.brooklinerec.com/152/Kirrane-Ice-Skating-Rink",
+   "cta": "Rink hours",
+   "word": "SKATE",
+   "look": "baize"
+  },
+  {
+   "title": "Prince Spaghetti Day",
+   "when": "Tonight, 7 pm",
+   "facts": "Adults · Larz Anderson Auto Museum",
+   "text": "Historian Anthony Sammarco on the Boston ad that people of a certain age can still recite. A good one to bring a parent or grandparent to.",
+   "url": "https://www.larzanderson.org/event-details/wednesday-is-prince-spaghetti-day",
+   "cta": "Details",
+   "word": "SPAGHETTI",
+   "look": "sauce"
+  },
+  {
+   "title": "The car museum, free",
+   "when": "Sat and Sun, 10 am to 3 pm",
+   "facts": "Free for up to 4 with a library pass · $15 adults without",
+   "text": "Borrow the Larz Anderson pass from the Brookline Village library with your Brookline card. Kids under 6 are free anyway.",
+   "url": "https://brooklinelibrary.org/what-we-have/passes",
+   "cta": "Reserve the pass",
+   "recheck": "Pass availability and museum hours",
+   "word": "VROOM",
+   "look": "oil"
+  },
+  {
+   "title": "Dune: Part Three in 70mm",
+   "when": "Evenings at the Coolidge",
+   "facts": "Coolidge Corner (C) · 2 hr 20 min",
+   "text": "For after bedtime, if you can land a sitter: the big one, on film, in Moviehouse 1.",
+   "url": "https://coolidge.org/films/dune-part-three-70mm",
+   "cta": "Showtimes",
+   "recheck": "Only listed through Dec 31 so far. Confirm it is still playing Jan 8 to 10, or swap in a Booksmith event.",
+   "word": "SAND",
+   "look": "ginger"
+  }
+ ],
+ "feature": {
+  "title": "February vacation: book now",
+  "text": "School is closed Monday Feb 15 to Friday Feb 19.",
+  "dates": [
+   [
+    "Jan 18",
+    "<b>Registration closes for Puppet Showplace's Puppet Adventure.</b> Grades 2 to 6. $650 for five days, $520 for four, and siblings get $25 off."
+   ],
+   [
+    "Jan 28",
+    "<b>Viking Sports early-bird pricing ends.</b> Ages 5 to 12 at the Brookline High gym: $425 for the week until then, $475 after."
+   ],
+   [
+    "Now",
+    "<b>Half-price museum passes.</b> Brookline residents can book the Children's Museum, Museum of Science and Aquarium up to 8 weeks ahead. Vacation week is already open."
+   ]
+  ],
+  "url": "february.html",
+  "cta": "See everything for February"
+ },
+ "free": [
+  [
+   "Tue 10:30 am",
+   "<b>Family Storytime</b>, Coolidge Corner Library. Ages 0 to 5, no ticket."
+  ],
+  [
+   "Wed 10:30 am",
+   "<b>Singalong</b> at Coolidge Corner, or <b>Storytime</b> at Brookline Village (free ticket from 10 am)."
+  ],
+  [
+   "Thu 3:30 pm",
+   "<b>Kids Crafternoon</b>, Coolidge Corner Library. Ages 5 to 9."
+  ]
+ ],
  "town": [
-  ["8", "Jan", "Comments due on 1280 Boylston St", "The state environmental review closes.", "https://www.brooklinema.gov/m/newsflash/Home/Detail/2643"],
-  ["13", "Jan", "Six affordable condos, 45 Bartlett Crescent", "Applications due. The lottery is Jan 20.", "https://www.brooklinema.gov/m/newsflash/Home/Detail/2642"],
-  ["15", "Jan", "Affordable 2-bedroom, 19 Englewood Ave", "$346,888. Applications due.", "https://www.brooklinema.gov/m/newsflash/Home/Detail/2654"]],
- "sponsor": {"title": "This spot is for one Brookline business a week.", "text": "Always labeled, and never in the picks above. If you run a local business Brookline families should know about, reply to this email."},
- "question": "What's the one Brookline thing you wish more people knew about? Hit reply. The best answers go in a future issue, with your first name if you're OK with that."
+  [
+   "8",
+   "Jan",
+   "Comments due on 1280 Boylston St",
+   "The state environmental review closes.",
+   "https://www.brooklinema.gov/m/newsflash/Home/Detail/2643"
+  ],
+  [
+   "13",
+   "Jan",
+   "Six affordable condos, 45 Bartlett Crescent",
+   "Applications due. The lottery is Jan 20.",
+   "https://www.brooklinema.gov/m/newsflash/Home/Detail/2642"
+  ],
+  [
+   "15",
+   "Jan",
+   "Affordable 2-bedroom, 19 Englewood Ave",
+   "$346,888. Applications due.",
+   "https://www.brooklinema.gov/m/newsflash/Home/Detail/2654"
+  ]
+ ],
+ "sponsor": {
+  "title": "This spot is for one Brookline business a week.",
+  "text": "Always labeled, and never in the picks above. If you run a local business Brookline families should know about, reply to this email."
+ },
+ "question": "What's the one Brookline thing you wish more people knew about? Hit reply. The best answers go in a future issue, with your first name if you're OK with that.",
+ "cover": {
+  "word": "STAY IN|TOWN",
+  "alt": "Stay in town, in letters stretched to fill the shape of Brookline"
+ }
 }
