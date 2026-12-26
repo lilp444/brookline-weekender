@@ -26,9 +26,27 @@ const upcoming=()=>data.events.filter(e=>e.d>=today);
 function fold(ev){const seen=new Map(),out=[];for(const e of ev){const k=e.title+'|'+e.venue;if(seen.has(k)){seen.get(k).also.push(e.d)}else{const x={...e,also:[]};seen.set(k,x);out.push(x)}}return out}
 const dl=d=>d===today?'Today':fmtDy(d);
 
-/* signup: honest until a newsletter platform exists */
-['1','2','3'].forEach(n=>$('f'+n).addEventListener('submit',ev=>{ev.preventDefault();const v=$('e'+n).value.trim();
-  $('m'+n).textContent=/.+@.+\..+/.test(v)?'Signups open with the first issue. Your address was not saved, so please check back here soon.':'Please enter an email address.'}));
+/* signup: every form.su posts to one Kit form. KIT_FORM is a public form id, never an API key.
+   While it is empty nothing is sent and the page says so. */
+const KIT_FORM='';
+const src=(new URLSearchParams(location.search).get('src')||'').replace(/[^\w-]/g,'').slice(0,40);
+['1','2','3'].forEach(n=>{const f=$('f'+n),i=$('e'+n),m=$('m'+n),b=f.querySelector('button');
+  f.addEventListener('submit',async ev=>{ev.preventDefault();
+    if(b.disabled)return;
+    const v=i.value.trim();
+    if(!/^\S+@\S+\.\S+$/.test(v)){m.textContent='Please enter an email address.';i.focus();return}
+    if(!KIT_FORM){m.textContent='Signups open with the first issue. Your address was not saved, so please check back here soon.';return}
+    b.disabled=true;m.textContent='Signing you up\u2026';
+    try{
+      const d=new FormData();d.append('email_address',v);if(src)d.append('fields[source]',src);
+      const r=await fetch('https://app.kit.com/forms/'+KIT_FORM+'/subscriptions',{method:'POST',headers:{Accept:'application/json'},body:d});
+      const j=await r.json();
+      if(j.status==='quarantined'&&/^https:\/\/([\w-]+\.)*(kit|convertkit)\.com\//.test(j.url||'')){location.href=j.url;return}
+      if(j.status!=='success'){const e=j.errors&&j.errors.messages;m.textContent=e&&e.length?e.join(' '):'That didn\u2019t go through. Please check the address and try again.';return}
+      f.hidden=true;m.textContent='You\u2019re in. '+(today<'2027-01-07'?'The first issue comes on Thursday, January 7.':'Look for the next issue on Thursday.');
+    }catch(e){m.textContent='That didn\u2019t go through, so you\u2019re not signed up yet. Please try again in a minute.'}
+    finally{b.disabled=false}
+  })});
 
 function filtered(){
   const q=$('q').value.trim().toLowerCase(),c=$('cat').value,h=$('hood').value;

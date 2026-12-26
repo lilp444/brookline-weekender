@@ -29,6 +29,7 @@ button,input,select{font:inherit;color:inherit}
 
 /* signup */
 form.su{display:flex;gap:8px;max-width:500px;margin:0}
+form.su[hidden]{display:none}
 form.su input{flex:1;height:58px;padding:0 18px;border:0;border-radius:12px;background:#fff;font-size:17px}
 form.su input::placeholder{color:#6a746e}
 form.su .btn{height:58px;border-radius:12px;padding-inline:24px;font-size:17px}
