@@ -1,156 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "events": [
-  {
-   "d": "2026-12-24",
-   "t": "10:30 am, 1 pm",
-   "title": "The Holiday Sing-Along!",
-   "venue": "Puppet Showplace Theater",
-   "addr": "32 Station St",
-   "hood": "Brookline Village",
-   "cat": "Kids",
-   "cost": "$18.50 + $3 fee ($14.50 members)",
-   "desc": "Christmas Eve morning puppet sing-along with Sarah Nolen and Phil Berman. Ages 2 to 9 especially.",
-   "url": "https://www.puppetshowplace.org/calendar/2026/12/24/the-holiday-sing-along-by-sarah-nolen-and-phil-berman",
-   "src": "Puppet Showplace",
-   "dates": [
-    "2026-12-24"
-   ],
-   "ages": "2-9",
-   "entry": "Buy tickets",
-   "inout": "Indoor",
-   "score": 8
-  },
-  {
-   "d": "2026-12-26",
-   "t": "10:30 am",
-   "title": "Home Alone (Kids' Show)",
-   "venue": "Coolidge Corner Theatre",
-   "addr": "290 Harvard St",
-   "hood": "Coolidge Corner",
-   "cat": "Kids",
-   "cost": "$9.50 kids, $11.50 adults",
-   "ages": "10+",
-   "entry": "Buy tickets",
-   "inout": "Indoor",
-   "dates": [
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "desc": "The holiday classic on the big screen at a Saturday and Sunday morning Kids' Show. The Coolidge recommends it for ages 10 and up. 1 hr 43 min.",
-   "url": "https://coolidge.org/films/home-alone",
-   "src": "Coolidge Corner Theatre",
-   "score": 9
-  },
-  {
-   "d": "2026-12-26",
-   "t": "11:30 am",
-   "title": "Family JAM Storytime",
-   "venue": "Brookline Village Library, Children's Program Room",
-   "addr": "361 Washington St",
-   "hood": "Brookline Village",
-   "src": "Public Library of Brookline (via Patch)",
-   "url": "https://brooklinelibrary.libcal.com/calendar",
-   "inout": "Indoor",
-   "cat": "Kids",
-   "cost": "Free",
-   "ages": "0-5",
-   "entry": "Drop-in, check ticket rule at the Children's Desk",
-   "desc": "Songs, stories and movement for families, on the day after Christmas when Brookline Village is the only library branch open.",
-   "score": 8
-  },
-  {
-   "d": "2026-12-27",
-   "t": "Sun 10:30 am, 1, 3 pm; Mon to Wed 10:30 am, 1 pm",
-   "title": "Hansel and Gretel",
-   "venue": "Puppet Showplace Theater",
-   "addr": "32 Station St",
-   "hood": "Brookline Village",
-   "cat": "Kids",
-   "cost": "$18.50 + $3 fee ($14.50 members)",
-   "desc": "Tanglewood Marionettes' hand-carved puppets tell the fairy tale in 45 minutes. Recommended for ages 4 to 9. Weekend mornings sell out first, so book ahead.",
-   "url": "https://www.puppetshowplace.org/calendar/2026/12/27/hansel-and-gretel-by-tanglewood-marionettes",
-   "src": "Puppet Showplace",
-   "dates": [
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "ages": "4-9",
-   "entry": "Buy tickets",
-   "inout": "Indoor",
-   "pick": true,
-   "score": 11
-  },
-  {
-   "d": "2026-12-27",
-   "t": "3 pm",
-   "title": "Family Crafternoon: Snowpeople!",
-   "venue": "Brookline Village Library, Children's Program Room",
-   "addr": "361 Washington St",
-   "hood": "Brookline Village",
-   "src": "Public Library of Brookline (via Patch)",
-   "url": "https://brooklinelibrary.libcal.com/calendar",
-   "inout": "Indoor",
-   "cat": "Kids",
-   "cost": "Free",
-   "ages": "Families",
-   "entry": "Drop-in",
-   "desc": "Make snowpeople together, snow or no snow. Pairs well with the 1 pm Hansel and Gretel next door at Puppet Showplace.",
-   "score": 8
-  },
-  {
-   "d": "2026-12-28",
-   "t": "10:30 am",
-   "title": "Sensory Playdate",
-   "venue": "Brookline Village Library, Children's Program Room",
-   "addr": "361 Washington St",
-   "hood": "Brookline Village",
-   "src": "Public Library of Brookline (via Patch)",
-   "url": "https://brooklinelibrary.libcal.com/calendar",
-   "inout": "Indoor",
-   "cat": "Kids",
-   "cost": "Free",
-   "ages": "3-5",
-   "entry": "Check ticket rule at the Children's Desk",
-   "desc": "Hands-on sensory play stations for preschoolers. Ages 3 to 5.",
-   "score": 8
-  },
-  {
-   "d": "2026-12-28",
-   "t": "2 pm",
-   "title": "Super Smash Bros Tournament",
-   "venue": "Brookline Village Library, Druker Auditorium",
-   "addr": "361 Washington St",
-   "hood": "Brookline Village",
-   "src": "Public Library of Brookline (via Patch)",
-   "url": "https://brooklinelibrary.libcal.com/calendar",
-   "inout": "Indoor",
-   "cat": "Teens",
-   "cost": "Free",
-   "ages": "Kids and teens, ages not listed",
-   "entry": "Check the library calendar",
-   "desc": "A vacation-week Smash Bros tournament on the big screen in Druker Auditorium.",
-   "score": 7
-  },
-  {
-   "d": "2026-12-28",
-   "t": "4 pm",
-   "title": "Kids' Drop-in Crafts",
-   "venue": "Brookline Village Library, Children's Program Room",
-   "addr": "361 Washington St",
-   "hood": "Brookline Village",
-   "src": "Public Library of Brookline (via Patch)",
-   "url": "https://brooklinelibrary.libcal.com/calendar",
-   "inout": "Indoor",
-   "cat": "Kids",
-   "cost": "Free",
-   "ages": "Kids, ages not listed",
-   "entry": "Drop-in",
-   "desc": "Open craft table for kids during vacation week. Materials provided.",
-   "score": 7
-  },
   {
    "d": "2026-12-31",
    "t": "2 to 4 pm",
@@ -189,7 +39,9 @@
    "entry": "Buy tickets",
    "inout": "Indoor",
    "pick": true,
-   "score": 10
+   "score": 10,
+   "word": "TANGLES",
+   "look": "gold"
   },
   {
    "d": "2027-01-03",
@@ -207,7 +59,26 @@
    "url": "https://coolidge.org/events/magic-beyond-featuring-illusionist-david-garrity",
    "src": "Coolidge Corner Theatre",
    "pick": true,
-   "score": 10
+   "score": 10,
+   "word": "SLEEVES",
+   "look": "curtain"
+  },
+  {
+   "d": "2027-01-03",
+   "t": "10:30 am",
+   "title": "Sunday Story Time with Diana",
+   "venue": "Brookline Booksmith",
+   "addr": "279 Harvard St",
+   "hood": "Coolidge Corner",
+   "cat": "Kids",
+   "cost": "Free",
+   "ages": "4-8",
+   "entry": "Drop-in",
+   "inout": "Indoor",
+   "desc": "The Booksmith's kids bookseller reads a stack of silly and sweet picture books. Aimed at ages 4 to 8, everyone welcome.",
+   "url": "https://brooklinebooksmith.com/event/2027-01-03/sunday-story-time-diana",
+   "src": "Brookline Booksmith",
+   "score": 8
   },
   {
    "d": "2027-01-07",
@@ -225,7 +96,9 @@
    "entry": "See site",
    "inout": "Indoor",
    "pick": true,
-   "score": 8
+   "score": 8,
+   "word": "ANTHONY",
+   "look": "sauce"
   },
   {
    "d": "2027-01-09",
@@ -242,7 +115,10 @@
    "desc": "Saturday-morning Kids' Show. The Coolidge recommends its Kids' Shows for ages 3 to 10.",
    "url": "https://coolidge.org/films/frozen",
    "src": "Coolidge Corner Theatre",
-   "score": 8
+   "score": 8,
+   "word": "THAW",
+   "look": "ice",
+   "pick": true
   },
   {
    "d": "2027-01-17",
@@ -277,7 +153,9 @@
    "url": "https://coolidge.org/events/josh-and-jamtones",
    "src": "Coolidge Corner Theatre",
    "pick": true,
-   "score": 10
+   "score": 10,
+   "word": "DAD ROCK",
+   "look": "loud"
   },
   {
    "d": "2027-01-23",
@@ -337,7 +215,9 @@
    "inout": "Indoor",
    "pick": true,
    "score": 10,
-   "ages": "All ages"
+   "ages": "All ages",
+   "word": "FINALLY",
+   "look": "stage"
   },
   {
    "d": "2027-01-30",
@@ -403,8 +283,14 @@
   {
    "due": "",
    "title": "Holiday trash and Town Hall hours",
-   "desc": "Town offices close at 12:30 pm Dec 24 and Dec 31 and all day Dec 25 and Jan 1. Friday trash and recycling moves to Saturday both weeks.",
+   "desc": "Town offices close at 12:30 pm Dec 31 and all day Jan 1, reopening Jan 4 at 8 am. Friday trash and recycling moves to Saturday this week.",
    "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2656"
+  },
+  {
+   "due": "2027-01-29",
+   "title": "Free recycling for old holiday string lights",
+   "desc": "Drop off broken or unwanted string lights through January 29.",
+   "url": "https://www.brooklinema.gov/m/newsflash/Home/Detail/2653"
   },
   {
    "due": "2027-01-08",
@@ -444,12 +330,17 @@
    "url": "https://coolidge.org/films/dune-part-three-70mm"
   },
   {
-   "title": "Behemoth!, Elsinore, Paper Tiger, Minotaur, Wild Horse Nine, Club Kid",
+   "title": "The Debut (2026) in 35mm",
+   "note": "35mm print",
+   "url": "https://coolidge.org/films/debut-2026"
+  },
+  {
+   "title": "Werwulf, Tender Loving Care, Elsinore, Behemoth!, Minotaur, Club Kid",
    "note": "Now playing",
    "url": "https://coolidge.org/showtimes"
   },
   {
-   "title": "Kids' Shows: Home Alone, Magic & Beyond, Frozen",
+   "title": "Kids' Shows: Magic & Beyond, Frozen, Cool Runnings",
    "note": "Weekend mornings, 10:30 am",
    "url": "https://coolidge.org/programs/kids-shows"
   }
@@ -497,7 +388,7 @@
    "url": "https://www.brooklinerec.com/152/Kirrane-Ice-Skating-Rink"
   }
  ],
- "everyNote": "Library programs follow the school year and may pause over the break; libraries close at 2 pm Dec 24 and all day Dec 25. Rink hours change on holidays, so check before you go.",
+ "everyNote": "Library storytimes follow the school year, so expect them back the week of January 4; check the library calendar first. Rink hours change on holidays.",
  "ahead": [
   {
    "title": "February vacation (Feb 15 to 19): book now",
